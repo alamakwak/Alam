@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Esai Alam — Lembar Soal</title>
+  <style>
+    :root {
+      --bg: #0b0f1a;
+      --card: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #22c55e;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(180deg, #020617, #0b0f1a);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    header {
+      padding: 4.5rem 1.5rem 3.5rem;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header h1 {
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      margin-bottom: 1rem;
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 1.5rem 5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 2.8rem 2rem;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.8rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: #e5e7eb;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 140px;
+      background: #020617;
+      color: var(--text);
+      border: 1px solid #1f2933;
+      border-radius: 12px;
+      padding: 1rem;
+      font-size: 0.95rem;
+      resize: vertical;
+    }
+
+    textarea::placeholder {
+      color: #6b7280;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .card { padding: 2.2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Esai Tema Alam</h1>
+    <p>
+      Kerjakan soal-soal esai di bawah ini dengan pendapat dan pemikiran
+      pribadi kamu. Tidak ada jawaban benar atau salah — yang dinilai
+      adalah kejujuran, logika, dan kedalaman pemikiran.
+    </p>
+  </header>
+
+  <main>
+
+    <div class="card">
+      <h2>Soal 1</h2>
+      <p>
+        Menurut pendapatmu, apa peran alam dalam kehidupan manusia sehari-hari?
+        Jelaskan dengan contoh nyata di sekitar kamu.
+      </p>
+      <textarea placeholder="Tulis jawaban kamu di sini..."></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Soal 2</h2>
+      <p>
+        Banyak manusia mengeksploitasi alam demi kepentingan ekonomi.
+        Bagaimana pandanganmu tentang hal tersebut? Apakah ada batas
+        yang seharusnya tidak dilanggar?
+      </p>
+      <textarea placeholder="Tulis jawaban kamu di sini..."></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Soal 3</h2>
+      <p>
+        Ceritakan satu pengalaman pribadi kamu yang membuatmu merasa
+        lebih dekat atau lebih sadar akan pentingnya alam.
+      </p>
+      <textarea placeholder="Tulis jawaban kamu di sini..."></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Soal 4</h2>
+      <p>
+        Menurut kamu, apa dampak jangka panjang jika manusia terus
+        mengabaikan kelestarian alam?
+      </p>
+      <textarea placeholder="Tulis jawaban kamu di sini..."></textarea>
+    </div>
+
+    <div class="card">
+      <h2>Soal 5</h2>
+      <p>
+        Jika kamu diberi kesempatan untuk menyampaikan satu pesan
+        kepada generasi mendatang tentang alam, apa yang akan kamu katakan?
+      </p>
+      <textarea placeholder="Tulis jawaban kamu di sini..."></textarea>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 — Lembar Esai Tema Alam</p>
+  </footer>
+
+</body>
+</html>
